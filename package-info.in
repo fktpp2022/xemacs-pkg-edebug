@@ -1,0 +1,19 @@
+(edebug
+  (standards-version 1.1
+   version VERSION
+   author-version AUTHOR_VERSION
+   date DATE
+   build-date BUILD_DATE
+   maintainer MAINTAINER
+   distribution xemacs
+   priority low
+   category CATEGORY
+   dump nil
+   description "An Emacs Lisp debugger."
+   filename FILENAME
+   md5sum MD5SUM
+   size SIZE
+   provides (edebug cl-read cust-print eval-reg cl-specs)
+   requires (REQUIRES)
+   type regular
+))
